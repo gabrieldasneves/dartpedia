@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tasks/features/auth/presentation/login_page.dart';
+import 'package:tasks/features/settings/presentation/settings_page.dart';
 
 class TasksPage extends StatelessWidget {
   const TasksPage({super.key});
@@ -18,10 +18,10 @@ class TasksPage extends StatelessWidget {
                 onPressed: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => LoginPage()),
+                    MaterialPageRoute(builder: (context) => SettingsPage()),
                   );
                 },
-                child: Text('Logout'),
+                child: Text('Settings'),
               ),
             ),
           ],
