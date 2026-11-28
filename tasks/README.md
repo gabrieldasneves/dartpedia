@@ -1,17 +1,28 @@
 # tasks
 
-A new Flutter project.
+Flutter app for [dartpedia](https://github.com/gabrieldasneves/dartpedia).
 
-## Getting Started
+Requires the Flutter SDK with Dart `^3.13.7`.
 
-This project is a starting point for a Flutter application.
+## Run
 
-A few resources to get you started if this is your first Flutter project:
+From the `tasks` directory:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The login screen is still in `lib/main.dart`. The other files under `lib/` are empty placeholders.
+
+## Layout
+
+The `lib/` folder is organized by feature. Each feature keeps its own screens and data. Shared app setup stays in `app/`. Inside a feature, `presentation/` is the UI and `data/` is where that feature loads or saves data.
+
+| Path | Role |
+| --- | --- |
+| `lib/main.dart` | App entrypoint |
+| `lib/app/` | App shell: theme and routes |
+| `lib/features/auth/` | Login screen, its state, and auth data |
+| `lib/features/tasks/` | Tasks screen and tasks data |
+| `test/` | Tests |
