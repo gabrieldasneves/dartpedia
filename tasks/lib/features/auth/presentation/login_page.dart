@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tasks/features/tasks/presentation/tasks_page.dart';
 
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
@@ -33,7 +34,15 @@ class LoginPage extends StatelessWidget {
             ),
             Padding(
               padding: EdgeInsets.all(10),
-              child: ElevatedButton(onPressed: () {}, child: Text('Login')),
+              child: ElevatedButton(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => TasksPage()),
+                  );
+                },
+                child: Text('Login'),
+              ),
             ),
           ],
         ),
