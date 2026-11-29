@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tasks/features/settings/presentation/settings_page.dart';
+import 'package:go_router/go_router.dart';
 import 'package:tasks/features/tasks/data/task_repository.dart';
 
 class TasksPage extends StatefulWidget {
@@ -27,12 +27,7 @@ class _TasksPageState extends State<TasksPage> {
         title: const Text('Tasks'),
         actions: [
           IconButton(
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const SettingsPage()),
-              );
-            },
+            onPressed: () => context.go('/tasks/settings'),
             icon: const Icon(Icons.settings),
           ),
         ],

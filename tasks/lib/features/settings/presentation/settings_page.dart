@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:tasks/features/tasks/presentation/tasks_page.dart';
+import 'package:go_router/go_router.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -15,36 +15,21 @@ class SettingsPage extends StatelessWidget {
             Padding(
               padding: EdgeInsets.all(10),
               child: ElevatedButton(
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => TasksPage()),
-                  );
-                },
+                onPressed: () => context.go('/tasks'),
                 child: Text('Tasks'),
               ),
             ),
             Padding(
               padding: EdgeInsets.all(10),
               child: ElevatedButton(
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => TasksPage()),
-                  );
-                },
+                onPressed: () => context.go('/login'),
                 child: Text('Logout'),
               ),
             ),
             Padding(
               padding: EdgeInsets.all(10),
               child: ElevatedButton(
-                onPressed: () {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => TasksPage()),
-                  );
-                },
+                onPressed: () => context.go('/login'),
                 child: Text('Delete account'),
               ),
             ),
