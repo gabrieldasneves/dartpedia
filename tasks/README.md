@@ -9,11 +9,12 @@ Requires the Flutter SDK with Dart `^3.13.7`.
 From the `tasks` directory:
 
 ```bash
+cp .env.example .env
 flutter pub get
-flutter run
+flutter run --dart-define-from-file=.env
 ```
 
-The login screen is still in `lib/main.dart`. The other files under `lib/` are empty placeholders.
+`.env` is not committed. Its values are compiled into the app, so it must not hold real secrets.
 
 ## Layout
 
